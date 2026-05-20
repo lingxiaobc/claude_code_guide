@@ -1,0 +1,33 @@
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Obsidian（不纳入版本控制）
+.obsidian/
+
+# Claude Code 本地配置
+.claude/settings.local.json
+
+# 教程文章中的图片（图片文件较大，不入版本控制）
+claude_code使用教程/**/image/
+# 保留教程 .md 文件和目录结构
+!claude_code使用教程/**/*.md
+!claude_code使用教程/**/.gitkeep
+
+# 生成的封面图
+**/cover/
+generated_images/
+
+# 临时文件
+*.tmp
+*.bak
